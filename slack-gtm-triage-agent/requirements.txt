@@ -1,0 +1,4 @@
+slack_bolt>=1.21
+anthropic>=0.40
+simple_salesforce>=1.12
+mcp>=2.3
